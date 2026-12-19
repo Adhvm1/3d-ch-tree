@@ -161,7 +161,7 @@ function frame(now){requestAnimationFrame(frame);if(now-last<30)return;const dt=
  /* HUD */
  let nl=0;for(let g=0;g<nLights;g++)if(9+3.4*g/nLights<=t)nl++;
  $('tt').textContent='t '+(t<10?'0':'')+t.toFixed(2)+'s';
- $('hud').textContent='@merry.christmas · 2026\nrotation '+(((deg%360)+360)%360).toFixed(2)+'°     lights  '+nl+'\nletters '+fmt(nc);
+ $('hud').textContent='@Adhvm\nrotation '+(((deg%360)+360)%360).toFixed(2)+'°     lights  '+nl+'\nletters '+fmt(nc);
  fpsN++;if(now-fpsT>1000){$('fps').textContent='running · '+Math.min(30,Math.round(fpsN*1000/(now-fpsT)))+' fps';fpsT=now;fpsN=0}
  if((fc++&1)===0)codeView(t)}
 resize();requestAnimationFrame(frame);
